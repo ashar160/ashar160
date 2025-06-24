@@ -25,7 +25,7 @@
 
 ### 🧠 About Me
 
-- 👨‍💻 I’m **@ashar160**
+- 👨‍💻 I’m **Ashar Kamran**
 - 🌍 From **Karachi, Pakistan**, building cool things for the web
 - 🎯 Currently mastering **React & advanced UI/UX**
 - 🤝 Open to **Paid Projects** & **Collaborations**
